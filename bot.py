@@ -1775,7 +1775,7 @@ def create_stats_inline_keyboard():
 
 @dp.message(CommandStart())
 async def start_command(message: types.Message):
-    IMAGE_URL = "https://t.me/vzbfegu/385"
+    IMAGE_URL = "https://t.me/islamchnd/363"
 
     welcome_text = f"""
 ▓▒░ <b>GX SMS BOMBER BOT</b> ░▒▓
